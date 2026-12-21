@@ -1,7 +1,7 @@
 class Mapbox < Formula
   desc "Command-line interface for Mapbox APIs"
   homepage "https://github.com/mapbox/mapbox-cli"
-  version "2.1.1"
+  version "2.2.0"
 
   MAPBOX_CLI_USER_AGENT = "mapbox-cli-tap-install/1".freeze
 
@@ -9,11 +9,11 @@ class Mapbox < Formula
     if Hardware::CPU.arm?
       url "https://cli.mapbox.com/v#{version}/mapbox-v#{version}-aarch64-apple-darwin.tar.gz",
           user_agent: MAPBOX_CLI_USER_AGENT
-      sha256 "5ed9deb892b76c765d89e7115d11764c3dbf62ef8370bc2c16a3fb4b77862a17"
+      sha256 "da07cd54941bbdfcdc7ca40ce1577b3eee7cfe87686de821faabae0689d79cd5"
     else
       url "https://cli.mapbox.com/v#{version}/mapbox-v#{version}-x86_64-apple-darwin.tar.gz",
           user_agent: MAPBOX_CLI_USER_AGENT
-      sha256 "f0541791cd2cb787f2645f6caaf5a57b7be9818b78fdeeca1e6edfd742f06454"
+      sha256 "94e22c30aec09e70feb738ff03b2f09ebb61a763341ac1589e51677cf8fbea07"
     end
   end
 
@@ -21,11 +21,11 @@ class Mapbox < Formula
     if Hardware::CPU.arm?
       url "https://cli.mapbox.com/v#{version}/mapbox-v#{version}-aarch64-unknown-linux-musl.tar.gz",
           user_agent: MAPBOX_CLI_USER_AGENT
-      sha256 "6666a533b17b87464640e7ea22e6989fd02afc14a13b401212103aa343573f0a"
+      sha256 "6b6a08a106d63a4ee168d67b6bdd55a26dbf6d059ccf1906cee8962e533a76d6"
     else
       url "https://cli.mapbox.com/v#{version}/mapbox-v#{version}-x86_64-unknown-linux-musl.tar.gz",
           user_agent: MAPBOX_CLI_USER_AGENT
-      sha256 "18138724755145b01a50268579ce85389a8542bf376e3ff3f50bbdba31710c8c"
+      sha256 "852ad519e9a81feb55e8863131f932644274adab74d2563432d573073d8c5fd8"
     end
   end
 
